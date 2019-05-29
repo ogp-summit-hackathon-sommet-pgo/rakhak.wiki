@@ -1,0 +1,5 @@
+OpenSpace was created during the OGP Global Summit Hackathon to address the SDG indicator 11.7.1: Mobilize open data to identify the share of public use of open spaces in cities. What percentage is green space? How often are they used? How much open space is accessible to children? Older persons? Persons with disabilities? 
+
+Users can choose a particular suburb, city or country through our web app tool of where they wish to receive the statistics for. Our tool downloads the image of the particular area chosen on Google Maps and analyses the color of pixels. The different colors correlate to different types of infrastructure, such as parks, buildings, beaches and more, and thus a percentage of the amount of the infrastructure in the area is provided. 
+
+The tool can be used to effectively create more green spaces throughout the city and make it as accessible as possible by viewing the types of infrastructure around it. 
